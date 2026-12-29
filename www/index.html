@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Halflight</title>
+<meta name="claude:search" content="Halflight is a 3D endless runner game for phones and desktop. A fox-masked courier runs along a bridge that exists in two worlds, one sunlit and one moonlit; the player swipes to change lanes, jump and slide, and taps to cross between worlds. Bright storybook look with a coral day and a teal night. Similar in genre to Subway Surfers and Temple Run.">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#0b2c3b">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="menu">
+<canvas id="c" aria-label="Game view"></canvas>
+
+<div id="load"><b>Halflight</b><span>Lighting the lanterns</span></div>
+
+<div id="hud">
+  <button id="pause" aria-label="Pause"><svg viewBox="0 0 24 24"><rect x="5" y="4" width="5" height="16" rx="2"/><rect x="14" y="4" width="5" height="16" rx="2"/></svg></button>
+  <div id="eye" aria-label="How awake the Hollow is"><svg viewBox="0 0 120 64"><path id="lid" d=""/><g id="iris"><circle cx="60" cy="32" r="15"/><ellipse id="pupil" cx="60" cy="32" rx="4" ry="12"/></g><path id="rim" d=""/></svg></div>
+  <div id="pts"><b id="score">0</b><span><i class="gl"></i><em id="got">0</em></span></div>
+  <div id="mult" hidden></div>
+  <div id="buffs"><div id="bHalf" hidden>Both worlds<u></u></div><div id="bPull" hidden>Lodestone<u></u></div></div>
+  <div id="toast" aria-live="polite"></div>
+  <div id="hint" aria-live="polite"></div>
+</div>
+
+<section id="menu">
+  <header><h1>Halflight</h1><p id="best"></p></header>
+  <footer>
+    <div id="skins"><button id="prev" aria-label="Previous fox"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><div><b id="skName"></b><span id="skInfo"></span></div><button id="next" aria-label="Next fox"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    <button id="play" class="big">Run</button>
+    <div class="row"><button id="mute" class="txt">Sound on</button><button id="learn" class="txt">How to play</button><span id="purse"><i class="gl"></i><em id="bank">0</em></span></div>
+  </footer>
+</section>
+
+<section id="over" hidden>
+  <div class="card"><h2 id="why"></h2><strong id="final">0</strong><p id="line"></p>
+  <button id="again" class="big">Run again</button><button id="home" class="txt">Back to the bridge</button></div>
+</section>
+<section id="paused" hidden><div class="card"><h2>Paused</h2><button id="resume" class="big">Keep running</button><button id="quit" class="txt">End this run</button></div></section>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
